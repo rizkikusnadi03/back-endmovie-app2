@@ -4,3 +4,4 @@ node_modules/
 Thumbs.db
 init-db.sql
 movie-app.postman_collection.json
+*.md
